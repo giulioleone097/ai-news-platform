@@ -14,6 +14,6 @@
   "dependencies": {
     "@atlasnews/adapters": "workspace:*",
     "@atlasnews/core": "workspace:*",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   }
 }
